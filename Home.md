@@ -19,5 +19,4 @@ A universal and versatile high power single board computer(SBC) Uninteruptable P
   - Drive Bay Case Mount
   - Standalone Case
 
-
-![Image](/assets/OpenUPS.png)
+![Image](https://github.com/tomek-szczesny/OpenUPS/blob/main/assets/OpenUPS.png)

@@ -2,4 +2,4 @@ The OpenUPS system is comprised of a Power Management System and Battery Managem
 
 ## System Diagram
 
-![Image](/assets/OpenUPS_Diagram.png)
+![Image](https://github.com/tomek-szczesny/OpenUPS/blob/main/assets/OpenUPS_Diagram.png)
